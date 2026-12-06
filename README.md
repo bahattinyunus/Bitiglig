@@ -110,3 +110,7 @@ Lütfen açtığınız PR'larda neyi değiştirdiğinizi kısaca açıklamayı u
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakabilirsiniz. 
 
 > *"Türk Oğuz beyleri, milleti, işitin: Üstte mavi gök çökmedikçe, altta yağız yer delinmedikçe, senin ilini ve töreni kim bozabilir?"*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
